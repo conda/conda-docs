@@ -42,5 +42,6 @@ conda/infrastructure:
     with:
       github_actions: true
       pre_commit: true
-      docs: pip
-      docs_directory: /
+      docs:
+        package-ecosystem: pip
+        directories: [/]

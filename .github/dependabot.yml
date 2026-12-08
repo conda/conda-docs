@@ -26,7 +26,7 @@ updates:
     cooldown:
       default-days: 7
   - package-ecosystem: pip
-    directories: ["/docs/"]
+    directories: ["/"]
     schedule:
       interval: monthly
     groups:
