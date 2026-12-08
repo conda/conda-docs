@@ -7,7 +7,7 @@ conda/infrastructure:
   - .github/workflows/cla.yml
   - .github/workflows/update.yml
 
-  # [optional] to include repo in https://github.com/orgs/conda/projects/2
+  # [optional] issue label automation
   - .github/workflows/issues.yml
   - .github/workflows/labels.yml
 
