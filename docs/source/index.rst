@@ -1,4 +1,4 @@
-===================
+brew install gh===================
 Conda Documentation
 ===================
 
